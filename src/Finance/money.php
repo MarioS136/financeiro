@@ -37,9 +37,9 @@ function money_to_cents(string $value): int
  * Converte um DECIMAL vindo da BD
 
  */
-function decimal_to_cents(string $value): int
+function decimal_to_cents(string|int|float $value): int
 {
-    $value = trim($value);
+    $value = trim((string) $value);
 
     if (!preg_match('/^-?\d+(\.\d{1,2})?$/', $value)) {
         throw new InvalidArgumentException(

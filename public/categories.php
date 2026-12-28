@@ -147,6 +147,7 @@ $categories = $stmt->fetchAll();
             cursor: pointer;
             font-size: 14px;
             background: #ffffff;
+            color: #222222;
         }
 
 

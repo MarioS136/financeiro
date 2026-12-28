@@ -842,6 +842,9 @@ $recentTransactions =
             Contas
         </a>
 
+	<a href="categories.php">
+   	    Categorias
+	</a>
 
         <a
             href="logout.php"
